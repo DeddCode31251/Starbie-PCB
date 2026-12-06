@@ -43,8 +43,7 @@ A tiny motion-controlled digital pet, basically a desktop Tamagotchi. Totally no
 
 # License 
 
-**MIT**
+Under License.
 
 # Author 
-
-**Deadcode**
+Mark Richard
